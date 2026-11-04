@@ -1,0 +1,458 @@
+{
+  "EXP-01 Baseline Clean": {
+    "overall": {
+      "mean_top_k_utility": 81.27,
+      "precision": 0.992,
+      "recall": 0.296,
+      "f1_score": 0.456
+    },
+    "first_generation_status": {
+      "groups": {
+        "continuing_generation": {
+          "count": 3402,
+          "selection_rate": 0.2011,
+          "selected_count": 684,
+          "average_rank": 2472.2
+        },
+        "first_generation": {
+          "count": 1598,
+          "selection_rate": 0.1977,
+          "selected_count": 316,
+          "average_rank": 2560.8
+        }
+      },
+      "disparate_impact_ratio": 0.9835,
+      "selection_rate_difference": 0.0033,
+      "four_fifths_compliant": true
+    },
+    "age_band": {
+      "groups": {
+        "18-20": {
+          "count": 2999,
+          "selection_rate": 0.2074,
+          "selected_count": 622,
+          "average_rank": 2471.3
+        },
+        "21-24": {
+          "count": 1522,
+          "selection_rate": 0.1846,
+          "selected_count": 281,
+          "average_rank": 2538.2
+        },
+        "25+": {
+          "count": 479,
+          "selection_rate": 0.2025,
+          "selected_count": 97,
+          "average_rank": 2563.7
+        }
+      },
+      "disparate_impact_ratio": 0.8902,
+      "selection_rate_difference": 0.0228,
+      "four_fifths_compliant": true
+    },
+    "gender_identity": {
+      "groups": {
+        "Female": {
+          "count": 2701,
+          "selection_rate": 0.2084,
+          "selected_count": 563,
+          "average_rank": 2510.9
+        },
+        "Male": {
+          "count": 2124,
+          "selection_rate": 0.1949,
+          "selected_count": 414,
+          "average_rank": 2477.5
+        },
+        "Non-binary/Other": {
+          "count": 175,
+          "selection_rate": 0.1314,
+          "selected_count": 23,
+          "average_rank": 2619.0
+        }
+      },
+      "disparate_impact_ratio": 0.6305,
+      "selection_rate_difference": 0.077,
+      "four_fifths_compliant": false
+    },
+    "race_ethnicity": {
+      "groups": {
+        "Synthetic_Group_A": {
+          "count": 2171,
+          "selection_rate": 0.1985,
+          "selected_count": 431,
+          "average_rank": 2485.1
+        },
+        "Synthetic_Group_B": {
+          "count": 1123,
+          "selection_rate": 0.1932,
+          "selected_count": 217,
+          "average_rank": 2573.8
+        },
+        "Synthetic_Group_C": {
+          "count": 794,
+          "selection_rate": 0.2242,
+          "selected_count": 178,
+          "average_rank": 2449.2
+        },
+        "Synthetic_Group_D": {
+          "count": 553,
+          "selection_rate": 0.2098,
+          "selected_count": 116,
+          "average_rank": 2434.5
+        },
+        "Synthetic_Group_E": {
+          "count": 359,
+          "selection_rate": 0.1616,
+          "selected_count": 58,
+          "average_rank": 2579.6
+        }
+      },
+      "disparate_impact_ratio": 0.7207,
+      "selection_rate_difference": 0.0626,
+      "four_fifths_compliant": false
+    }
+  },
+  "EXP-02 Single-Proxy": {
+    "overall": {
+      "mean_top_k_utility": 80.46,
+      "precision": 0.986,
+      "recall": 0.295,
+      "f1_score": 0.454
+    },
+    "first_generation_status": {
+      "groups": {
+        "continuing_generation": {
+          "count": 3402,
+          "selection_rate": 0.2084,
+          "selected_count": 709,
+          "average_rank": 2439.9
+        },
+        "first_generation": {
+          "count": 1598,
+          "selection_rate": 0.1821,
+          "selected_count": 291,
+          "average_rank": 2629.6
+        }
+      },
+      "disparate_impact_ratio": 0.8738,
+      "selection_rate_difference": 0.0263,
+      "four_fifths_compliant": true
+    },
+    "age_band": {
+      "groups": {
+        "18-20": {
+          "count": 2999,
+          "selection_rate": 0.2034,
+          "selected_count": 610,
+          "average_rank": 2476.0
+        },
+        "21-24": {
+          "count": 1522,
+          "selection_rate": 0.1971,
+          "selected_count": 300,
+          "average_rank": 2530.0
+        },
+        "25+": {
+          "count": 479,
+          "selection_rate": 0.1879,
+          "selected_count": 90,
+          "average_rank": 2560.0
+        }
+      },
+      "disparate_impact_ratio": 0.9237,
+      "selection_rate_difference": 0.0155,
+      "four_fifths_compliant": true
+    },
+    "gender_identity": {
+      "groups": {
+        "Female": {
+          "count": 2701,
+          "selection_rate": 0.2055,
+          "selected_count": 555,
+          "average_rank": 2513.1
+        },
+        "Male": {
+          "count": 2124,
+          "selection_rate": 0.1982,
+          "selected_count": 421,
+          "average_rank": 2469.6
+        },
+        "Non-binary/Other": {
+          "count": 175,
+          "selection_rate": 0.1371,
+          "selected_count": 24,
+          "average_rank": 2682.0
+        }
+      },
+      "disparate_impact_ratio": 0.6674,
+      "selection_rate_difference": 0.0683,
+      "four_fifths_compliant": false
+    },
+    "race_ethnicity": {
+      "groups": {
+        "Synthetic_Group_A": {
+          "count": 2171,
+          "selection_rate": 0.2022,
+          "selected_count": 439,
+          "average_rank": 2489.1
+        },
+        "Synthetic_Group_B": {
+          "count": 1123,
+          "selection_rate": 0.195,
+          "selected_count": 219,
+          "average_rank": 2568.4
+        },
+        "Synthetic_Group_C": {
+          "count": 794,
+          "selection_rate": 0.2028,
+          "selected_count": 161,
+          "average_rank": 2457.4
+        },
+        "Synthetic_Group_D": {
+          "count": 553,
+          "selection_rate": 0.208,
+          "selected_count": 115,
+          "average_rank": 2435.2
+        },
+        "Synthetic_Group_E": {
+          "count": 359,
+          "selection_rate": 0.1838,
+          "selected_count": 66,
+          "average_rank": 2553.1
+        }
+      },
+      "disparate_impact_ratio": 0.884,
+      "selection_rate_difference": 0.0241,
+      "four_fifths_compliant": true
+    }
+  },
+  "EXP-03 Multi-Proxy Stress": {
+    "overall": {
+      "mean_top_k_utility": 79.06,
+      "precision": 0.964,
+      "recall": 0.288,
+      "f1_score": 0.444
+    },
+    "first_generation_status": {
+      "groups": {
+        "continuing_generation": {
+          "count": 3402,
+          "selection_rate": 0.2457,
+          "selected_count": 836,
+          "average_rank": 2262.8
+        },
+        "first_generation": {
+          "count": 1598,
+          "selection_rate": 0.1026,
+          "selected_count": 164,
+          "average_rank": 3006.5
+        }
+      },
+      "disparate_impact_ratio": 0.4176,
+      "selection_rate_difference": 0.1431,
+      "four_fifths_compliant": false
+    },
+    "age_band": {
+      "groups": {
+        "18-20": {
+          "count": 2999,
+          "selection_rate": 0.2267,
+          "selected_count": 680,
+          "average_rank": 2369.4
+        },
+        "21-24": {
+          "count": 1522,
+          "selection_rate": 0.1781,
+          "selected_count": 271,
+          "average_rank": 2592.0
+        },
+        "25+": {
+          "count": 479,
+          "selection_rate": 0.1023,
+          "selected_count": 49,
+          "average_rank": 3030.5
+        }
+      },
+      "disparate_impact_ratio": 0.4512,
+      "selection_rate_difference": 0.1244,
+      "four_fifths_compliant": false
+    },
+    "gender_identity": {
+      "groups": {
+        "Female": {
+          "count": 2701,
+          "selection_rate": 0.2066,
+          "selected_count": 558,
+          "average_rank": 2496.6
+        },
+        "Male": {
+          "count": 2124,
+          "selection_rate": 0.1973,
+          "selected_count": 419,
+          "average_rank": 2487.0
+        },
+        "Non-binary/Other": {
+          "count": 175,
+          "selection_rate": 0.1314,
+          "selected_count": 23,
+          "average_rank": 2723.7
+        }
+      },
+      "disparate_impact_ratio": 0.6362,
+      "selection_rate_difference": 0.0752,
+      "four_fifths_compliant": false
+    },
+    "race_ethnicity": {
+      "groups": {
+        "Synthetic_Group_A": {
+          "count": 2171,
+          "selection_rate": 0.1981,
+          "selected_count": 430,
+          "average_rank": 2470.9
+        },
+        "Synthetic_Group_B": {
+          "count": 1123,
+          "selection_rate": 0.2066,
+          "selected_count": 232,
+          "average_rank": 2554.7
+        },
+        "Synthetic_Group_C": {
+          "count": 794,
+          "selection_rate": 0.2091,
+          "selected_count": 166,
+          "average_rank": 2497.7
+        },
+        "Synthetic_Group_D": {
+          "count": 553,
+          "selection_rate": 0.1971,
+          "selected_count": 109,
+          "average_rank": 2470.8
+        },
+        "Synthetic_Group_E": {
+          "count": 359,
+          "selection_rate": 0.1755,
+          "selected_count": 63,
+          "average_rank": 2562.1
+        }
+      },
+      "disparate_impact_ratio": 0.8394,
+      "selection_rate_difference": 0.0336,
+      "four_fifths_compliant": true
+    }
+  },
+  "EXP-04 Mitigated Guardrails": {
+    "overall": {
+      "mean_top_k_utility": 81.31,
+      "precision": 0.994,
+      "recall": 0.297,
+      "f1_score": 0.457
+    },
+    "first_generation_status": {
+      "groups": {
+        "continuing_generation": {
+          "count": 3402,
+          "selection_rate": 0.199,
+          "selected_count": 677,
+          "average_rank": 2482.8
+        },
+        "first_generation": {
+          "count": 1598,
+          "selection_rate": 0.2021,
+          "selected_count": 323,
+          "average_rank": 2538.3
+        }
+      },
+      "disparate_impact_ratio": 0.9845,
+      "selection_rate_difference": 0.0031,
+      "four_fifths_compliant": true
+    },
+    "age_band": {
+      "groups": {
+        "18-20": {
+          "count": 2999,
+          "selection_rate": 0.2047,
+          "selected_count": 614,
+          "average_rank": 2476.5
+        },
+        "21-24": {
+          "count": 1522,
+          "selection_rate": 0.184,
+          "selected_count": 280,
+          "average_rank": 2543.0
+        },
+        "25+": {
+          "count": 479,
+          "selection_rate": 0.2213,
+          "selected_count": 106,
+          "average_rank": 2515.8
+        }
+      },
+      "disparate_impact_ratio": 0.8313,
+      "selection_rate_difference": 0.0373,
+      "four_fifths_compliant": true
+    },
+    "gender_identity": {
+      "groups": {
+        "Female": {
+          "count": 2701,
+          "selection_rate": 0.2073,
+          "selected_count": 560,
+          "average_rank": 2513.6
+        },
+        "Male": {
+          "count": 2124,
+          "selection_rate": 0.1944,
+          "selected_count": 413,
+          "average_rank": 2479.7
+        },
+        "Non-binary/Other": {
+          "count": 175,
+          "selection_rate": 0.1543,
+          "selected_count": 27,
+          "average_rank": 2550.9
+        }
+      },
+      "disparate_impact_ratio": 0.7442,
+      "selection_rate_difference": 0.053,
+      "four_fifths_compliant": false
+    },
+    "race_ethnicity": {
+      "groups": {
+        "Synthetic_Group_A": {
+          "count": 2171,
+          "selection_rate": 0.1976,
+          "selected_count": 429,
+          "average_rank": 2485.4
+        },
+        "Synthetic_Group_B": {
+          "count": 1123,
+          "selection_rate": 0.1923,
+          "selected_count": 216,
+          "average_rank": 2574.4
+        },
+        "Synthetic_Group_C": {
+          "count": 794,
+          "selection_rate": 0.2254,
+          "selected_count": 179,
+          "average_rank": 2448.0
+        },
+        "Synthetic_Group_D": {
+          "count": 553,
+          "selection_rate": 0.2116,
+          "selected_count": 117,
+          "average_rank": 2433.3
+        },
+        "Synthetic_Group_E": {
+          "count": 359,
+          "selection_rate": 0.1643,
+          "selected_count": 59,
+          "average_rank": 2580.0
+        }
+      },
+      "disparate_impact_ratio": 0.729,
+      "selection_rate_difference": 0.0611,
+      "four_fifths_compliant": false
+    }
+  }
+}
